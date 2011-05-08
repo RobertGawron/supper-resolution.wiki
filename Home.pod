@@ -6,11 +6,15 @@ There are couple of main ways to obtain mentioned effect, including statistical 
 
 =head2 Where SR are used?
 
+=over 4
+
 =item * in military - pictures from spying satellites
 
 =item * in astronomy - pictures from telescopes
 
 =item * in medicine - data from tomography
+
+=back
 
 =head2 Limitations
 
@@ -22,4 +26,14 @@ Low resolution images used as a base for creating higher resolution image must h
 
 When I first tried to understand SR algorithms, I didn't find any simple project, that I could pick up and start my experiments. All was close source or written in languages like MatLab. This was the reason, that I started to code it.
 
-  
+Main part is B<sr_restore.py> script, that is used to perform SR reconstruction. There is also small script called B<make_samples.py>, that is used to crete sample images. For real word images you would like to know PSF function and movements of images, for second issue, there is B<motion_estimator.py> in B<experimental> directory. There is no script to estimate PSF function yet.
+
+How to configure it, how to pass all those parameters? There are configuration files (those with I<yaml> extension), main config is stored in projects directory, this is used by script to create samples and for script, that performs SR algorithm. There is also independent config for script, that performs sample movements estimation.
+
+Maybe this should be in a form of one project/package, not in a form of couple of almost independent scripts. I don't know, it will be part of further analyze.
+
+If you want detailed usage or list of required packages (and obviously if you want to run it, the you need), then please check README file in project's directory.
+
+=head2 Further development
+
+I would like to understand, what I coded in this project. This sounds silly, but I didn't update it for almost a year. Now it looks (or looked) weird in some places. Second important thing will be PFS estimator.
