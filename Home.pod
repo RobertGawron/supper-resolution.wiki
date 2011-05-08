@@ -6,9 +6,11 @@ There are couple of main ways to obtain mentioned effect, including statistical 
 
 =head2 Where SR are used?
 
-* in military - pictures from spying satellites
-* in astronomy - pictures from telescopes
-* in medicine - data from tomography
+=item * in military - pictures from spying satellites
+
+=item * in astronomy - pictures from telescopes
+
+=item * in medicine - data from tomography
 
 =head2 Limitations
 
