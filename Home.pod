@@ -4,31 +4,21 @@ Super resolution (SR) algorithms are used to obtain high resolution images from 
 
 There are couple of main ways to obtain mentioned effect, including statistical methods, transform image info frequency domain, using neural network, or mixing it.
 
-=head2 Where SR are used?
-
-=over 4
-
-=item * in military - pictures from spying satellites
-
-=item * in astronomy - pictures from telescopes
-
-=item * in medicine - data from tomography
-
-=back
+Where SR algorithms are used? In B<in military> (spying satellites), B<in astronomy> (telescopes), B<in medicine> (data from tomography) and others.
 
 =head2 Limitations
 
-To obtain high resolution image it's needed PSF function and movement of sample images. This is "must have", but if there are more data available (e.g. about optic in camera or camera's movement), then it's possible to create better model and obtain better results.
+To obtain high resolution image, it's needed PSF function and movement of sample images. This is "must have", but if there are more data available (e.g. details of optic in camera or camera's movement), then it's possible to create better model and obtain better results.
 
-Low resolution images used as a base for creating higher resolution image must have some offsets. It can be e.g. move of satellite or move of camera. This movement is required for perform SR algorithm.
+Low resolution images used as a base for creating higher resolution image must have some movements. It can be e.g. move of satellite or move of camera. This movement is required for perform SR algorithm.
  
 =head2 About project
 
-When I first tried to understand SR algorithms, I didn't find any simple project, that I could pick up and start my experiments. All was close source or written in languages like MatLab. This was the reason, that I started to code it.
+When I first tried to understand SR algorithms, I didn't find any simple project, that I could pick up and start experiments. All of them were close source or written in languages like MatLab (I don't like it!). This were the reasons, that I started to code it.
 
-Project was (re)designed, to allow maximum flexibility, it can be use from command line, as a library, or as a base for GUI application (this is one of further plan). Bellow we will discuss, how to use it from command line.
+Project was (re)designed, to allow maximum flexibility, it can be use from command line, as a library, or as a base for GUI application (this is one of further plan). Bellow I will discuss, how to use it from command line.
 
-Work with project is done, by using image.py, it isn't interactive, that means, that you invoke it with params passed from command lines and then you get results. To perform new action you need execute it with different set of argument. At first it may looks bizarre and inefficient, but I think, that for this particular project it was the best option.
+Work with project is done, by using B<image.py> script, it isn't interactive, that means, that you invoke it with params passed from command lines and then you get results. To perform new action you need execute it with different set of argument. At first it may looks bizarre and inefficient, but I think, that for this particular project it was the best option.
 
 Actions are:
 
