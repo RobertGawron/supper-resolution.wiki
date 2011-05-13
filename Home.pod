@@ -26,13 +26,22 @@ Low resolution images used as a base for creating higher resolution image must h
 
 When I first tried to understand SR algorithms, I didn't find any simple project, that I could pick up and start my experiments. All was close source or written in languages like MatLab. This was the reason, that I started to code it.
 
-Main part is B<sr_restore.py> script, that is used to perform SR reconstruction. There is also small script called B<make_samples.py>, that is used to crete sample images. For real word images you would like to know PSF function and movements of images, for second issue, there is B<motion_estimator.py> in B<experimental> directory. There is no script to estimate PSF function yet.
+Project was (re)designed, to allow maximum flexibility, it can be use from command line, as a library, or as a base for GUI application (this is one of further plan). Bellow we will discuss, how to use it from command line.
 
-How to configure it, how to pass all those parameters? There are configuration files (those with I<yaml> extension), main config is stored in projects directory, this is used by script to create samples and for script, that performs SR algorithm. There is also independent config for script, that performs sample movements estimation.
+Work with project is done, by using image.py, it isn't interactive, that means, that you invoke it with params passed from command lines and then you get results. To perform new action you need execute it with different set of argument. At first it may looks bizarre and inefficient, but I think, that for this particular project it was the best option.
 
-Maybe this should be in a form of one project/package, not in a form of couple of almost independent scripts. I don't know, it will be part of further analyze.
+Actions are:
 
-If you want detailed usage or list of required packages (and obviously if you want to run it, the you need), then please check README file in project's directory.
+=over 4
+
+=item * restoration,
+
+=item * samples, this will create a set of samples, that may be used to check performance of SR algorithm, second argument must be path to original image
+
+=item * movement, 
+
+=back  
+
 
 =head2 Further development
 
