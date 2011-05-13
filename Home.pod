@@ -1,4 +1,4 @@
-=head2 What is super resolution algorithms?
+=head2 What is super resolution algorithm?
 
 =head3 Abstract
 
