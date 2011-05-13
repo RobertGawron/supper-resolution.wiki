@@ -4,7 +4,7 @@ Super resolution (SR) algorithms are used to obtain high resolution images from 
 
 There are couple of main ways to obtain mentioned effect, including statistical methods, transform image info frequency domain, using neural network, or mixing it.
 
-Where SR algorithms are used? In B<in military> (spying satellites), B<in astronomy> (telescopes), B<in medicine> (data from tomography) and others.
+Where SR algorithms are used? In B<military> (spying satellites), B<astronomy> (telescopes), B<medicine> (data from tomography) and others.
 
 =head2 Limitations
 
@@ -24,11 +24,11 @@ Actions are:
 
 =over 4
 
-=item * restoration,
+=item * B<restoration>,
 
-=item * samples, this will create a set of samples, that may be used to check performance of SR algorithm, second argument must be path to original image
+=item * B<samples>, this will create a set of samples, that may be used to check performance of SR algorithm, second argument must be path to original image
 
-=item * movement, 
+=item * B<movement>, 
 
 =back  
 
