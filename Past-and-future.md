@@ -4,6 +4,6 @@ When I first tried to understand SR algorithms, I didn't find any simple project
 
 Project was (re)designed, to allow maximum flexibility, it can be use from command line, as a library, or as a base for GUI application (this is one of further plan). Bellow I will discuss, how to use it from command line.
 
-# In future..
+## In future..
 
 There will be PSF function estimator. Someday.
