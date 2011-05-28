@@ -14,21 +14,17 @@ Now you may download our tool either by clicking Download on [main page](https:/
 For most users, this project doesn't require additional setup. You may want to tune default behavior by edit _config.yaml_. All of its variables are there commented in details.
 
 ## Usage
-=head3 Usage from command line
 
-Work with project is done, by using B<image.py> script, it isn't interactive, that means, that you invoke it with params passed from command lines and then you get results. To perform new action you need execute it with different set of argument. At first it may looks bizarre and inefficient, but I think, that for this particular project it was the best option.
+Work with project is done, by using **image.py** script, it isn't interactive, that means, that you invoke it with params passed from command lines and then you get results. To perform new action you need execute it with different set of argument. At first it may looks bizarre and inefficient, but I think, that for this particular project it was the best option.
 
 Actions are:
+1. **samples** - generate set of samples, that may be used to test SR algorithm
+1. **movement** - compute movement vector between samples
+1. **restoration** - perform SR algorithm on given images
 
-=over 4
+This may look complicated, so we will show couple of samples:
 
-=item * B<restoration>,
 
-=item * B<samples>, this will create a set of samples, that may be used to check performance of SR algorithm, second argument must be path to original image
-
-=item * B<movement>, 
-
-=back  
 
 ## Advanced
 [TODO]
