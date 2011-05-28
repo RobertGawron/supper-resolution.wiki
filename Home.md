@@ -1,2 +1,2 @@
-1. [[Theoretical background]] - where those algorithms are used, why they are different from resize methods, what data is needed for them
-1. [[Usage]] - explains installation, requirements, configuration, how to generate input samples, compute movements, and finally, how to perform super-resolution restoration of HR image
+1. [[Theoretical background]] - where those algorithms are used, why they are different from resize methods, what data is needed for them.
+1. [[Usage]] - explains installation, requirements, configuration, how to generate input samples, compute movements, and finally, how to perform super-resolution restoration of HR image.
