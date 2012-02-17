@@ -4,6 +4,8 @@ When I first tried to understand SR algorithms, I didn't find any simple project
 
 Project was (re)designed, to allow maximum flexibility, it can be use from command line, as a library, or as a base for GUI application (this is one of further plan). Bellow I will discuss, how to use it from command line.
 
+Next it was another time redesigned pointlessly complicated. Big step were changes made by Vanmeerbeeck Geert, that made estimated images much better and decreased time of estimation. 
+
 ## In future..
 
 There will be PSF function estimator. Someday.
