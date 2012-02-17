@@ -5,31 +5,25 @@ Bellow is a list with all software, that needs to be installed:
 
 * Python 2.x
 * PIL library
-* PyYAML library
 
 Now you may download our tool either by clicking Download on [main page](https://github.com/RobertGawron/supper-resolution) or by downloading latest version from repository (you will need git client installed on your machine).
 
 ## Setup
 
-For most users, this project doesn't require additional setup. You may want to tune default behavior by edit _config.yaml_. All of its variables are there commented in details.
+For most users, this project doesn't require additional setup. You may want to tune default behavior by edit _myconfig.py_. All of its variables are there commented in details.
 
-## Usage
+## How to create set of input samples?
 
-Work with project is done, by using **image.py** script, it isn't interactive, that means, that you invoke it with params passed from command lines and then you get results. To perform new action you need execute it with different set of argument. At first it may looks bizarre and inefficient, but I think, that for this particular project it was the best option.
+Execute SamplesCreator.py script with path to original image image, e.g:
 
-Actions are:
+bash-3.2$ ./SamplesCreator.py samples/circuit.tif
 
-1. **samples** - generate set of samples, that may be used to test SR algorithm, second argument is path to original image
-1. **movement** - compute movement vector between samples
-1. **restoration** - perform SR algorithm on given images
+This will create set of images in _inputs_ directory.
 
-This may look complicated, so we will show couple of samples:
+## How to obtain high-resolution image from set of input samples?
 
-Generate samples from file in sample_images/diagram.tif
+Execute SRRestorer.py
 
-`bash-3.2$ ./image.py samples sample_images/diagram.tif`
+## Why I can't use set of images captured e.g. from my camera?
 
-[TODO]
-
-## Advanced
-[TODO]
+This is simplified model, where some factors are known (mostly psf and movement), for real world images those variables needs to be also estimated. At this moment it's not implemented.
