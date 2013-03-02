@@ -1,6 +1,6 @@
 ## Abstract
 
-Super resolution (SR) algorithms are used to obtain high resolution images from a set of low resolution samples. The high resolution image contains more information, that single low resolution sample image, so it's different from simple resize algorithms, where the amount of information in image stay the same after upsize.
+Super resolution (SR) algorithms are used to obtain high resolution images from a set of low resolution samples. The high resolution image contains more information that single low resolution sample image, so it's different from simple resize algorithms, where the amount of information in image stay the same after upsize.
 
 There are a couple of the main methods to obtain mentioned effect, including statistical methods, transform image info frequency domain, using neural network, or mixing it.
 
