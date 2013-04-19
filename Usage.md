@@ -16,9 +16,9 @@ The project doesn't require setup, but you may want to tune the default behavior
 
 Currently the script can't handle well real life images, but to check how this algorithm works you may use a set of images generated artificially. They are easier (known psf, movement between images is in known range, lack of noises).
 
-To create a set of low resolution images from a single high resolution image use SamplesCreator.py, e.g.:
+To create a set of low resolution images from a single high resolution image use SampleCreator.py, e.g.:
 
-bash-3.2$ ./SamplesCreator.py inputs samples/circuit.tif
+bash-3.2$ ./SampleCreator.py input samples/circuit.tif
 
 This will create in _inputs_ directory a set of images from samples/circuit.tif.
 
